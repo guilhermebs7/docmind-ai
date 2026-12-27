@@ -1,5 +1,6 @@
+<!-- Esse arquivo representa o que aparece na tela do usuário -->
 <main>
   <h1>Contratos inteligentes</h1>
-  <p role="status">{{ api() }}</p>
-  <router-outlet />
+  <p role="status">{{ api() }}</p> <!-- Isso é chamado de interpolação, Ela permite utilizar valores definidos no TypeScript dentro do HTML. A variável api do arquivo app.ts é justamente ela que está sendo utilizada aqui. Quando o backend responde, o texto exibido muda aurtomaticamente -->
+  <router-outlet /> <!-- funciona como um espaço reservado para as páginas da aplicação ex: /login , /dashboard -->
 </main>
