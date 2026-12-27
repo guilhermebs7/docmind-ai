@@ -1,6 +1,7 @@
-import { provideHttpClient } from '@angular/common/http';
-import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
-import { provideRouter } from '@angular/router';
+//Esse arquivo configura recursos que estarão disponíveis para a aplicação 
+import { provideHttpClient } from '@angular/common/http';    //Disponibiliza o HttpClient para realizar requisições HTTP
+import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';  //ProvideBrowser... Disponibiliza mecanismos para tratar erros globais que acontecem no navegador
+import { provideRouter } from '@angular/router'; //Disponibiliza o sistema de rotas do Angular
 import { routes } from './app.routes';
 
 export const appConfig: ApplicationConfig = {
