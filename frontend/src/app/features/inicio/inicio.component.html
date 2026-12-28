@@ -1,0 +1,14 @@
+<div class="perfil-container">
+  @if (perfil(); as p) {
+    <div class="perfil-info">
+      <h2>Olá, {{ p.nome }}</h2>
+      <p>{{ p.organizacao }} ({{ p.email }})</p>
+    </div>
+  } @else {
+    <p class="mensagem-status">{{ mensagem() }}</p>
+  }
+
+  <button mat-flat-button color="warn" type="button" (click)="auth.sair()">
+    Sair
+  </button>
+</div>
